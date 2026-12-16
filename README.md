@@ -41,7 +41,7 @@ Understanding customer purchasing patterns, product preferences, and discount se
 ---
 
 ## Dashboard Preview
-*(Tip: Take a screenshot of your Power BI dashboard, upload it to your repo, and paste it here so recruiters can view your visuals immediately!)*
+*(https://github.com/Vishnu031224/customer_behaviour_analysis/blob/main/Dashboard_preview.png)*
 
 ---
 
